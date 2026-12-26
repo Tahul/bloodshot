@@ -4,14 +4,14 @@ Package {
     caps: [.Fs, .Process, .Clock, .Env, .Stdio, .Net, .Scheduler]
     test_caps: [.Fs, .Process, .Clock, .Env, .Stdio, .Net, .Scheduler]
     deps: [
-        Dep { name: "abi" }
-        Dep { name: "ui", allow_ffi: true }
-        Dep { name: "ui.tokens" }
-        Dep { name: "audio", caps: [.Fs] }
-        Dep { name: "audio.sfx", caps: [.Fs] }
-        Dep { name: "timeline" }
-        Dep { name: "materials" }
-        Dep { name: "motion" }
+        Dep { name: "abi", source: .Blood }
+        Dep { name: "ui", source: .Blood, allow_ffi: true }
+        Dep { name: "ui.tokens", source: .Blood }
+        Dep { name: "audio", source: .Blood, caps: [.Fs] }
+        Dep { name: "audio.sfx", source: .Blood, caps: [.Fs] }
+        Dep { name: "timeline", source: .Blood }
+        Dep { name: "materials", source: .Blood }
+        Dep { name: "motion", source: .Blood }
     ]
     ffi: .Some { value: Ffi {
         symbols: ["bloodshot_*"]
